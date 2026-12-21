@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20103: Meaningful Communication in Dementia Care, Supermodular Comprehension Gain, and Staffing-Ratio Time Bounds"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20103-dementia-communication-care-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - lean4
+  - formal-verification
+  - dementia-care
+  - social-medicine
+  - gerontology
+  - hlth-20103

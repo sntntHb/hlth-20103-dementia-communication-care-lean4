@@ -1,0 +1,18 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20103: Maintaining Meaningful Communication in Dementia Care",
+  "description": "Standalone zero-import Lean 4.36.0 formalization of HLTH-20103 (Wendy Moyle, Frontiers in Dementia 2023, doi:10.3389/frdem.2023.1137897): dyadic comprehension supermodularity, agitation antipsychotic-sparing threshold, staffing-ratio interaction time bounds, and facility-wide quality-of-life aggregation.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "dementia care",
+    "social medicine",
+    "HLTH-20103"
+  ]
+}
