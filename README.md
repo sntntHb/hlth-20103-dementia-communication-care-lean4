@@ -1,6 +1,6 @@
 # HLTH-20103: Formal Dyadic Communication & Staffing Theory for Dementia Care (Lean 4)
 
-[![Verify Lean 4](https://github.com/sntntHb/hlth-20103-dementia-communication-care-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20103-dementia-communication-care-lean4/actions/workflows/verify-lean4.yml)
+[![Verify Lean 4](https://github.com/sntntHb/hlth-20103-dementia-communication-care-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20103-dementia-communication-care-lean4/actions/workflows/verify-lean4.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25485842.svg)](https://doi.org/10.5281/zenodo.25485842)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) formalization addressing **HLTH-20103** (Wendy Moyle, *"Grand challenge of maintaining meaningful communication in dementia care"*, *Frontiers in Dementia*, 2023, `doi:10.3389/frdem.2023.1137897`).
 
@@ -16,3 +16,7 @@ Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero externa
 lean -o DementiaCommunicationCareResolution.olean DementiaCommunicationCareResolution.lean
 python3 verify_all.py
 ```
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25485842`](https://doi.org/10.5281/zenodo.25485842)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25485841`](https://doi.org/10.5281/zenodo.25485841)
