@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20103: Maintaining Meaningful Communication in Dementia Care",
-  "description": "Standalone zero-import Lean 4.36.0 formalization of HLTH-20103 (Wendy Moyle, Frontiers in Dementia 2023, doi:10.3389/frdem.2023.1137897): dyadic comprehension supermodularity, agitation antipsychotic-sparing threshold, staffing-ratio interaction time bounds, and facility-wide quality-of-life aggregation.",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20103: Maintaining Meaningful Communication in Dementia Care",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20103</strong> (Wendy Moyle, <em>Grand challenge of maintaining meaningful communication in dementia care</em>, <em>Frontiers in Dementia</em>, 2023, DOI: 10.3389/frdem.2023.1137897), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Maintaining Meaningful Communication in Dementia Care</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>communication_comprehension_signal_gain</code> (communication comprehension signal gain) establishes <code>(a + da) · (p0 + dp) − a · p0 = a · dp + p0 · da + da · dp ∧ a · dp + p0 · da &lt; (a + da) · (p0 + dp) − a · p0</code>; (2) <code>agitation_medication_sparing_threshold</code> (agitation medication sparing threshold) establishes <code>0 &lt; (r0 − r1) · cA − cI ↔ cI &lt; (r0 − r1) · cA</code>; (3) <code>staff_ratio_interaction_time_bound</code> (staff ratio interaction time bound) establishes <code>T / k1 − T / k2 = (T · (k2 − k1)) / (k1 · k2) ∧ T / k2 &lt; T / k1</code>; (4) <code>care_home_quality_of_life_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; R i · q0 i) &lt; finSum (fun i =&gt; R i · q1 i)</code>). A concrete exact-rational witness <code>dementia_communication_care_witness</code> over <code>RatQ</code> verifies <code>a = 1/2, da = 1/5, p0 = 2/5, dp = 1/4, T = 480, k1 = 4, k2 = 8</code> satisfying <code>(a + da)·(p0 + dp) − a·p0 = 51/200 ∧ T / k1 − T / k2 = 60 ∧ 0 &lt; (3 − 1)·200 − 150</code>.</p><p>All proofs are machine-checked in <code>DementiaCommunicationCareResolution.lean</code> (1,179 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20103-dementia-communication-care-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -14,5 +14,12 @@
     "dementia care",
     "social medicine",
     "HLTH-20103"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3389/frdem.2023.1137897",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }

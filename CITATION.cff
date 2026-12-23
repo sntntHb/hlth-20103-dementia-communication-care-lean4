@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Pure Lean 4 Formal Resolution of HLTH-20103: Meaningful Communication in Dementia Care, Supermodular Comprehension Gain, and Staffing-Ratio Time Bounds"
+title: "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20103: Maintaining Meaningful Communication in Dementia Care"
 message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
 type: software
 authors:
-  - alias: sntntHb
-    name: sntntHb
+  - family-names: "Takeyama"
+    given-names: "Keito"
 repository-code: "https://github.com/sntntHb/hlth-20103-dementia-communication-care-lean4"
 license: MIT
 version: "1.0.0"
